@@ -1,0 +1,1 @@
+Welcome to the alexa-hue-bridge wiki! Let's use this for how-tos, tips, etc., for using the plugin.
