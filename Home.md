@@ -1,4 +1,5 @@
-##Overview
+## Overview
+
 The Alexa-Hue Bridge is a plugin for version 7+ of the [Indigo Home Automation system][1]. V3.x of this plugin emulates multiple Philips Hue bridges to publish Indigo actions and devices (on/off and dimmer types only) to most Amazon Alexa devices (Echo, Dot, FireTV, etc.).
 
 Use the latest 1.x release for Indigo 6.
