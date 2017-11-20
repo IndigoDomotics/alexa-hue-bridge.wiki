@@ -12,10 +12,6 @@
 
     Updated documentation and moved to Wiki. Change information now in Wiki.
 
-# **Bug Fixes**
-
-    Minor bug fixes.
-
 ### Version 3.0.12
 
 * **Enhanced validation**
