@@ -1,8 +1,12 @@
-### Version 3.0.16
+### Version 3.0.18
 
 * **New Feature**
 
     Disable Alexa (by Variable) - see WIKI.
+
+* **Bug Fixes**
+
+    Bug fixes around host address, port management and discovery. Code tidy-up.
 
 * **Documentation**
 
