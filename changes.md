@@ -1,3 +1,11 @@
+### Version 3.0.19
+
+* **Bug Fixes**
+
+    Bug fix to correct logic error resolving port address.
+    
+    Ensure that Discovery logging is defaulted to on.
+
 ### Version 3.0.18
 
 * **New Feature**
