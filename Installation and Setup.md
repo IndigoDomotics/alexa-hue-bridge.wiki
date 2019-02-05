@@ -2,7 +2,7 @@
 
 The Alexa-hue Bridge plugin interacts with Alexa devices (Echo, Dot etc). So, the first and most essential installation pre-requisite is that you have some Amazon Alexa devices (Echeo, Dot etc) to communicate with. This Plugin needs Alexa to "talk" to it!
 
-The plugin requires Indigo 7.x.
+The plugin requires Indigo 7+.
 
 The latest version of the plugin has been developed and tested on OS X El Capitan (10.11.6) and also tested on macOS Sierra (10.12.6). It is not yet tested on macOS High Sierra (10.13).
 
